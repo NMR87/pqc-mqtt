@@ -1,0 +1,225 @@
+profile,crossing,seq,ms
+LAN,Direct,1,0.590
+LAN,Direct,2,0.377
+LAN,Direct,3,0.200
+LAN,Direct,4,0.210
+LAN,Direct,5,0.211
+LAN,Direct,6,0.211
+LAN,Direct,7,0.192
+LAN,Direct,8,0.213
+LAN,Direct,9,0.203
+LAN,Direct,10,0.207
+LAN,Direct,11,0.239
+LAN,Direct,12,0.248
+LAN,Direct,13,0.246
+LAN,Direct,14,0.202
+LAN,Direct,15,0.244
+LAN,Direct,16,0.203
+LAN,Direct,17,0.184
+LAN,Direct,18,0.232
+LAN,Direct,19,0.185
+LAN,Direct,20,0.255
+LAN,Direct,21,0.178
+LAN,Direct,22,0.194
+LAN,Direct,23,0.243
+LAN,Direct,24,0.228
+LAN,Direct,25,0.247
+LAN,Direct,26,0.216
+LAN,Direct,27,0.243
+LAN,Direct,28,0.215
+LAN,Outer nginx,1,1.11
+LAN,Outer nginx,2,0.844
+LAN,Outer nginx,3,0.334
+LAN,Outer nginx,4,0.338
+LAN,Outer nginx,5,0.375
+LAN,Outer nginx,6,0.392
+LAN,Outer nginx,7,0.424
+LAN,Outer nginx,8,0.355
+LAN,Outer nginx,9,0.389
+LAN,Outer nginx,10,0.327
+LAN,Outer nginx,11,0.306
+LAN,Outer nginx,12,0.339
+LAN,Outer nginx,13,0.380
+LAN,Outer nginx,14,0.338
+LAN,Outer nginx,15,0.308
+LAN,Outer nginx,16,0.333
+LAN,Outer nginx,17,0.341
+LAN,Outer nginx,18,0.302
+LAN,Outer nginx,19,0.340
+LAN,Outer nginx,20,0.314
+LAN,Outer nginx,21,0.339
+LAN,Outer nginx,22,0.398
+LAN,Outer nginx,23,0.454
+LAN,Outer nginx,24,0.405
+LAN,Outer nginx,25,0.317
+LAN,Outer nginx,26,0.454
+LAN,Outer nginx,27,0.373
+LAN,Outer nginx,28,0.364
+R10,Direct,1,100
+R10,Direct,2,99.8
+R10,Direct,3,99.9
+R10,Direct,4,100
+R10,Direct,5,99.9
+R10,Direct,6,99.9
+R10,Direct,7,99.9
+R10,Direct,8,99.9
+R10,Direct,9,99.9
+R10,Direct,10,99.9
+R10,Direct,11,99.9
+R10,Direct,12,99.9
+R10,Direct,13,99.9
+R10,Direct,14,99.9
+R10,Direct,15,99.9
+R10,Direct,16,99.9
+R10,Direct,17,99.9
+R10,Direct,18,99.9
+R10,Direct,19,99.9
+R10,Direct,20,99.9
+R10,Direct,21,100
+R10,Direct,22,99.9
+R10,Direct,23,99.9
+R10,Direct,24,99.9
+R10,Direct,25,99.9
+R10,Direct,26,99.9
+R10,Direct,27,99.9
+R10,Direct,28,99.9
+R10,Outer nginx,1,101
+R10,Outer nginx,2,100
+R10,Outer nginx,3,100
+R10,Outer nginx,4,100
+R10,Outer nginx,5,100
+R10,Outer nginx,6,100
+R10,Outer nginx,7,100
+R10,Outer nginx,8,100
+R10,Outer nginx,9,100
+R10,Outer nginx,10,100
+R10,Outer nginx,11,100
+R10,Outer nginx,12,100
+R10,Outer nginx,13,100
+R10,Outer nginx,14,100
+R10,Outer nginx,15,100
+R10,Outer nginx,16,100
+R10,Outer nginx,17,100
+R10,Outer nginx,18,100
+R10,Outer nginx,19,100
+R10,Outer nginx,20,100
+R10,Outer nginx,21,100
+R10,Outer nginx,22,100
+R10,Outer nginx,23,100
+R10,Outer nginx,24,100
+R10,Outer nginx,25,100
+R10,Outer nginx,26,100
+R10,Outer nginx,27,100
+R10,Outer nginx,28,100
+R1,Direct,1,99.8
+R1,Direct,2,99.6
+R1,Direct,3,99.5
+R1,Direct,4,99.6
+R1,Direct,5,99.5
+R1,Direct,6,99.6
+R1,Direct,7,99.5
+R1,Direct,8,99.6
+R1,Direct,9,99.6
+R1,Direct,10,99.6
+R1,Direct,11,99.6
+R1,Direct,12,99.6
+R1,Direct,13,99.6
+R1,Direct,14,99.6
+R1,Direct,15,99.6
+R1,Direct,16,99.5
+R1,Direct,17,99.6
+R1,Direct,18,99.6
+R1,Direct,19,99.5
+R1,Direct,20,99.5
+R1,Direct,21,99.7
+R1,Direct,22,99.6
+R1,Direct,23,99.6
+R1,Direct,24,99.6
+R1,Direct,25,99.5
+R1,Direct,26,99.6
+R1,Direct,27,99.6
+R1,Direct,28,99.6
+R1,Outer nginx,1,101
+R1,Outer nginx,2,99.8
+R1,Outer nginx,3,99.7
+R1,Outer nginx,4,99.7
+R1,Outer nginx,5,99.7
+R1,Outer nginx,6,99.8
+R1,Outer nginx,7,99.8
+R1,Outer nginx,8,99.8
+R1,Outer nginx,9,99.7
+R1,Outer nginx,10,99.8
+R1,Outer nginx,11,99.8
+R1,Outer nginx,12,99.8
+R1,Outer nginx,13,99.7
+R1,Outer nginx,14,99.7
+R1,Outer nginx,15,99.8
+R1,Outer nginx,16,99.7
+R1,Outer nginx,17,99.7
+R1,Outer nginx,18,99.7
+R1,Outer nginx,19,99.8
+R1,Outer nginx,20,99.8
+R1,Outer nginx,21,99.7
+R1,Outer nginx,22,99.8
+R1,Outer nginx,23,99.7
+R1,Outer nginx,24,99.7
+R1,Outer nginx,25,99.8
+R1,Outer nginx,26,99.7
+R1,Outer nginx,27,99.7
+R1,Outer nginx,28,99.7
+LOSS,Direct,1,99.7
+LOSS,Direct,2,99.5
+LOSS,Direct,3,99.6
+LOSS,Direct,4,99.6
+LOSS,Direct,5,99.6
+LOSS,Direct,6,99.6
+LOSS,Direct,7,99.6
+LOSS,Direct,8,99.6
+LOSS,Direct,9,99.6
+LOSS,Direct,10,99.6
+LOSS,Direct,11,99.6
+LOSS,Direct,12,99.6
+LOSS,Direct,13,99.6
+LOSS,Direct,14,99.5
+LOSS,Direct,15,99.6
+LOSS,Direct,16,99.5
+LOSS,Direct,17,99.5
+LOSS,Direct,18,99.6
+LOSS,Direct,19,99.6
+LOSS,Direct,20,99.6
+LOSS,Direct,21,99.6
+LOSS,Direct,22,99.6
+LOSS,Direct,23,99.7
+LOSS,Direct,24,99.6
+LOSS,Direct,25,99.7
+LOSS,Direct,26,99.6
+LOSS,Direct,27,99.5
+LOSS,Direct,28,99.6
+LOSS,Outer nginx,1,101
+LOSS,Outer nginx,2,99.7
+LOSS,Outer nginx,3,99.8
+LOSS,Outer nginx,4,99.8
+LOSS,Outer nginx,5,99.7
+LOSS,Outer nginx,6,99.8
+LOSS,Outer nginx,7,99.7
+LOSS,Outer nginx,8,99.7
+LOSS,Outer nginx,9,99.8
+LOSS,Outer nginx,10,99.8
+LOSS,Outer nginx,11,99.8
+LOSS,Outer nginx,12,99.8
+LOSS,Outer nginx,13,99.8
+LOSS,Outer nginx,14,99.7
+LOSS,Outer nginx,15,99.7
+LOSS,Outer nginx,16,99.7
+LOSS,Outer nginx,17,99.7
+LOSS,Outer nginx,18,99.8
+LOSS,Outer nginx,19,99.8
+LOSS,Outer nginx,20,99.8
+LOSS,Outer nginx,21,99.7
+LOSS,Outer nginx,22,99.7
+LOSS,Outer nginx,23,99.8
+LOSS,Outer nginx,24,99.7
+LOSS,Outer nginx,25,99.7
+LOSS,Outer nginx,26,99.7
+LOSS,Outer nginx,27,99.7
+LOSS,Outer nginx,28,99.7

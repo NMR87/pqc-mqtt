@@ -1,0 +1,34 @@
+{
+  "title": "Reproduction package for “Non-Invasive Integration of Post-Quantum Cryptography into MQTT: Design and Performance Evaluation of TLS-Proxy Solutions”",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Ricchizzi, Nino",
+      "affiliation": "Lucerne University of Applied Sciences and Arts"
+    },
+    {
+      "name": "Widmer, Leonhard",
+      "affiliation": "Lucerne University of Applied Sciences and Arts"
+    },
+    {
+      "name": "Schwinne, Christian",
+      "affiliation": "Hamm-Lippstadt University of Applied Sciences"
+    },
+    {
+      "name": "Pelzl, Jan",
+      "affiliation": "Hamm-Lippstadt University of Applied Sciences"
+    }
+  ],
+  "description": "<p>We measured MQTT publishing over six direct and proxied paths, compared connection setup and acknowledgements with full TLS handshakes, and tested how changing the publisher-side proxy affected large transfers.</p>\n<p>The package includes the de-identified measurements, Mosquitto, stunnel and nginx configurations, and programs for timing new calls. The offline analysis regenerates the numerical tables and computes the large-payload comparison.</p>\n<p>The code and configuration files are licensed under the <a href=\"https://opensource.org/license/mit\">MIT License</a>. The measurement data, test inputs and documentation are licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>.</p>",
+  "keywords": [
+    "MQTT",
+    "post-quantum cryptography",
+    "TLS 1.3",
+    "ML-KEM",
+    "ML-DSA",
+    "stunnel",
+    "nginx",
+    "reproducibility"
+  ],
+  "license": "MIT"
+}

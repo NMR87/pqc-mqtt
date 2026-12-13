@@ -1,0 +1,11 @@
+/output/
+/certs/
+__pycache__/
+*.py[cod]
+*.so
+*.key
+*.keys
+*.pem
+.DS_Store
+.venv/
+.env

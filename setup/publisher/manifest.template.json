@@ -1,0 +1,213 @@
+{
+  "schema": "B02-v1",
+  "data_kind": null,
+  "phase": null,
+  "mode": null,
+  "run": null,
+  "block": null,
+  "path": null,
+  "call": null,
+  "connection": null,
+  "paths": {
+    "S2": [
+      "direct_classic"
+    ],
+    "S3": [
+      "direct_hybrid"
+    ],
+    "S4": [
+      "inner",
+      "outer_stunnel"
+    ],
+    "S5": [
+      "inner",
+      "outer_nginx"
+    ]
+  },
+  "expected": {
+    "direct_classic": {
+      "peer_name": "broker",
+      "group": "X25519",
+      "certificate_chain": "RSA-4096 (leaf, intermediate, root)",
+      "version": "TLSv1.3",
+      "suite": "TLS_AES_256_GCM_SHA384",
+      "mode": "full",
+      "tickets": false,
+      "early_data": false,
+      "ca_file": "ca.crt"
+    },
+    "direct_hybrid": {
+      "peer_name": "broker",
+      "group": "X25519MLKEM768",
+      "certificate_chain": "ML-DSA-65 (leaf, intermediate, root)",
+      "version": "TLSv1.3",
+      "suite": "TLS_AES_256_GCM_SHA384",
+      "mode": "full",
+      "tickets": false,
+      "early_data": false,
+      "ca_file": "ca-pqc.crt"
+    },
+    "inner": {
+      "peer_name": "broker",
+      "group": "X25519",
+      "certificate_chain": "RSA-4096 (leaf, intermediate, root)",
+      "version": "TLSv1.3",
+      "suite": "TLS_AES_256_GCM_SHA384",
+      "mode": "full",
+      "tickets": false,
+      "early_data": false,
+      "ca_file": "ca.crt"
+    },
+    "outer_stunnel": {
+      "peer_name": "proxyserver",
+      "group": "X25519MLKEM768",
+      "certificate_chain": "ML-DSA-65 (leaf, intermediate, root)",
+      "version": "TLSv1.3",
+      "suite": "TLS_AES_256_GCM_SHA384",
+      "mode": "full",
+      "tickets": false,
+      "early_data": false,
+      "ca_file": "ca-pqc-stunnel.crt"
+    },
+    "outer_nginx": {
+      "peer_name": "proxyserver",
+      "group": "X25519MLKEM768",
+      "certificate_chain": "ML-DSA-65 (leaf, intermediate, root)",
+      "version": "TLSv1.3",
+      "suite": "TLS_AES_256_GCM_SHA384",
+      "mode": "full",
+      "tickets": false,
+      "early_data": false,
+      "ca_file": "ca-pqc-nginx.crt"
+    }
+  },
+  "mqtt": {
+    "version": 5,
+    "qos": 1,
+    "retain": false,
+    "clean_start": true,
+    "session_expiry_s": 0,
+    "in_flight": 1,
+    "payload_bytes": 1024,
+    "topic": "b02/telemetry",
+    "username": "bench01",
+    "deadline_s": 10,
+    "publishes": 11,
+    "warmup": 0,
+    "tcp_nodelay": true
+  },
+  "observed": {
+    "direct_classic": {
+      "publisher": null,
+      "client_random": null,
+      "stream_ids_and_legs": null,
+      "start_end_and_last_contiguous_message": null,
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "suite": null,
+      "certificate_verify": null,
+      "presented_chain_sha256": null,
+      "trust_anchor_sha256": null,
+      "expected_name": null,
+      "peer_check_result": null,
+      "psk_origin": null,
+      "mode": null,
+      "tickets": null,
+      "early_data": null,
+      "evidence_refs": null,
+      "review_status": "pending"
+    },
+    "direct_hybrid": {
+      "publisher": null,
+      "client_random": null,
+      "stream_ids_and_legs": null,
+      "start_end_and_last_contiguous_message": null,
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "suite": null,
+      "certificate_verify": null,
+      "presented_chain_sha256": null,
+      "trust_anchor_sha256": null,
+      "expected_name": null,
+      "peer_check_result": null,
+      "psk_origin": null,
+      "mode": null,
+      "tickets": null,
+      "early_data": null,
+      "evidence_refs": null,
+      "review_status": "pending"
+    },
+    "inner": {
+      "publisher": null,
+      "client_random": null,
+      "stream_ids_and_legs": null,
+      "start_end_and_last_contiguous_message": null,
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "suite": null,
+      "certificate_verify": null,
+      "presented_chain_sha256": null,
+      "trust_anchor_sha256": null,
+      "expected_name": null,
+      "peer_check_result": null,
+      "psk_origin": null,
+      "mode": null,
+      "tickets": null,
+      "early_data": null,
+      "evidence_refs": null,
+      "review_status": "pending"
+    },
+    "outer_stunnel": {
+      "publisher": null,
+      "client_random": null,
+      "stream_ids_and_legs": null,
+      "start_end_and_last_contiguous_message": null,
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "suite": null,
+      "certificate_verify": null,
+      "presented_chain_sha256": null,
+      "trust_anchor_sha256": null,
+      "expected_name": null,
+      "peer_check_result": null,
+      "psk_origin": null,
+      "mode": null,
+      "tickets": null,
+      "early_data": null,
+      "evidence_refs": null,
+      "review_status": "pending"
+    },
+    "outer_nginx": {
+      "publisher": null,
+      "client_random": null,
+      "stream_ids_and_legs": null,
+      "start_end_and_last_contiguous_message": null,
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "suite": null,
+      "certificate_verify": null,
+      "presented_chain_sha256": null,
+      "trust_anchor_sha256": null,
+      "expected_name": null,
+      "peer_check_result": null,
+      "psk_origin": null,
+      "mode": null,
+      "tickets": null,
+      "early_data": null,
+      "evidence_refs": null,
+      "review_status": "pending"
+    }
+  },
+  "role_versions_and_config_hashes": {},
+  "network_route_and_reset": null,
+  "clock": null,
+  "capture": {
+    "host_interface_filter": null,
+    "byte_layer": null,
+    "offloads": null,
+    "drops": null,
+    "file_sha256": null
+  },
+  "diagnostic_pair_id": null,
+  "review_status": "pending"
+}

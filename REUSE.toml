@@ -1,0 +1,18 @@
+version = 1
+
+[[annotations]]
+path = [
+    ".gitattributes", ".gitignore", "analysis/*.py", "setup/*.py", "setup/*.c",
+    "setup/*.conf", "setup/publisher/*.py", "setup/publisher/*.cnf",
+    "setup/publisher/manifest.template.json",
+]
+SPDX-FileCopyrightText = "2026 The pqc-mqtt contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "README.md", "setup/README.md", ".zenodo.json", "data/**/*.csv",
+    "setup/publisher/payload.bin", "setup/publisher/SHA256SUMS",
+]
+SPDX-FileCopyrightText = "2026 The pqc-mqtt contributors"
+SPDX-License-Identifier = "CC-BY-4.0"

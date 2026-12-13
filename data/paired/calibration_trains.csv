@@ -1,0 +1,33 @@
+profile,crossing,direction,kind,sent,ip_bytes
+LAN,Direct,F,loss,3000,64
+LAN,Direct,F,rate,512,1200
+LAN,Direct,R,loss,3000,64
+LAN,Direct,R,rate,512,1200
+LAN,Outer nginx,F,loss,3000,64
+LAN,Outer nginx,F,rate,512,1200
+LAN,Outer nginx,R,loss,3000,64
+LAN,Outer nginx,R,rate,512,1200
+R10,Direct,F,loss,3000,64
+R10,Direct,F,rate,512,1200
+R10,Direct,R,loss,3000,64
+R10,Direct,R,rate,512,1200
+R10,Outer nginx,F,loss,3000,64
+R10,Outer nginx,F,rate,512,1200
+R10,Outer nginx,R,loss,3000,64
+R10,Outer nginx,R,rate,512,1200
+R1,Direct,F,loss,3000,64
+R1,Direct,F,rate,512,1200
+R1,Direct,R,loss,3000,64
+R1,Direct,R,rate,512,1200
+R1,Outer nginx,F,loss,3000,64
+R1,Outer nginx,F,rate,512,1200
+R1,Outer nginx,R,loss,3000,64
+R1,Outer nginx,R,rate,512,1200
+LOSS,Direct,F,loss,3000,64
+LOSS,Direct,F,rate,512,1200
+LOSS,Direct,R,loss,3000,64
+LOSS,Direct,R,rate,512,1200
+LOSS,Outer nginx,F,loss,3000,64
+LOSS,Outer nginx,F,rate,512,1200
+LOSS,Outer nginx,R,loss,3000,64
+LOSS,Outer nginx,R,rate,512,1200
